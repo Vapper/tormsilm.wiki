@@ -26,3 +26,6 @@
 * hoiatused archive.orgis - https://web.archive.org/web/20231001000000*/https://www.ilmateenistus.ee/ilm/prognoosid/hoiatused/
 * hoiatuste kriteeriumid - https://www.ilmateenistus.ee/ilmatarkus/kasulik-teada/hoiatuste-kriteeriumid/
 
+---
+# ERR uudiseallikad
+M'rksõnad - tagid on mittestandardsed ja suht suvaliselt ja 
